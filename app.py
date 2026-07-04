@@ -71,10 +71,19 @@ def add_custom_css() -> None:
             margin-bottom: 0;
         }
         div[data-testid="stMetric"] {
-            background: #ffffff;
-            border: 1px solid #e5e7eb;
+            background: #16324f;
+            border: 1px solid #38bdf8;
             border-radius: 8px;
             padding: 0.8rem;
+            box-shadow: 0 8px 20px rgba(2, 8, 23, 0.18);
+        }
+        div[data-testid="stMetric"] label,
+        div[data-testid="stMetric"] [data-testid="stMetricLabel"],
+        div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+            color: #f8fafc;
+        }
+        div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+            font-weight: 700;
         }
         </style>
         """,
